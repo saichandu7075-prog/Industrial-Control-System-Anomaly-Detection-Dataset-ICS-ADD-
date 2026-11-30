@@ -16,3 +16,12 @@ media/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Large local recordings and archives
+*.mp4
+*.mov
+*.mkv
+*.zip
+
+# Generated static files
+staticfiles/
